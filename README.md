@@ -11,13 +11,17 @@ Interactive Streamlit UI for the trained LSTM next-word prediction model.
 - `requirements.txt` — Python dependencies
 - `render.yaml` — Render deployment configuration (Blueprint)
 
-## Live Demo / Deploy on Render
+## Live Demo
+
+🚀 **Live App on Render:** https://next-word-prediction-lstm-bd7g.onrender.com
+
+*(Note: Deployed on Render's free tier — the first request after inactivity may take ~30–60 seconds to wake up.)*
+
+### Deploy Your Own Copy
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://dashboard.render.com/blueprint/new?repo=https://github.com/luckysingh708051-ai/Word_prediction)
 
-Click the button above (or open the [Render Blueprint deploy link](https://dashboard.render.com/blueprint/new?repo=https://github.com/luckysingh708051-ai/Word_prediction)) to deploy this app on Render using `render.yaml`.
-
-*(Once your Render service is live, share the generated `https://<your-app>.onrender.com` URL to replace or list it here.)*
+Click the button above (or open the [Render Blueprint deploy link](https://dashboard.render.com/blueprint/new?repo=https://github.com/luckysingh708051-ai/Word_prediction)) to deploy your own instance using `render.yaml`.
 
 ## Setup & Run
 
@@ -32,10 +36,6 @@ Click the button above (or open the [Render Blueprint deploy link](https://dashb
    ```bash
    streamlit run app.py
    ```
-
-3. Open in your browser:
-
-   - **Local URL:** http://localhost:8501
 
    *(Note: If you use Anaconda and already have TensorFlow installed in a conda environment, activate that environment first before running `streamlit run app.py`.)*
 
