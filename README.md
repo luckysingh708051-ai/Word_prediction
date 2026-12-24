@@ -33,6 +33,10 @@ Click the button above (or open the [Render Blueprint deploy link](https://dashb
    streamlit run app.py
    ```
 
+3. Open in your browser:
+
+   - **Local URL:** http://localhost:8501
+
    *(Note: If you use Anaconda and already have TensorFlow installed in a conda environment, activate that environment first before running `streamlit run app.py`.)*
 
 ## Features
