@@ -9,6 +9,15 @@ Interactive Streamlit UI for the trained LSTM next-word prediction model.
 - `tokenizer.pkl` — Fitted Keras `Tokenizer`
 - `max_len.pkl` — Maximum padded sequence length (`745`)
 - `requirements.txt` — Python dependencies
+- `render.yaml` — Render deployment configuration (Blueprint)
+
+## Live Demo / Deploy on Render
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://dashboard.render.com/blueprint/new?repo=https://github.com/luckysingh708051-ai/Word_prediction)
+
+Click the button above (or open the [Render Blueprint deploy link](https://dashboard.render.com/blueprint/new?repo=https://github.com/luckysingh708051-ai/Word_prediction)) to deploy this app on Render using `render.yaml`.
+
+*(Once your Render service is live, share the generated `https://<your-app>.onrender.com` URL to replace or list it here.)*
 
 ## Setup & Run
 
