@@ -13,7 +13,7 @@ Interactive Streamlit UI for the trained LSTM next-word prediction model.
 
 ## Live Demo
 
-🚀 **Live App on Render:** https://next-word-prediction-lstm-bd7g.onrender.com
+🚀 **Live App on Render:** https://next-word-prediction-lstm-dajd.onrender.com
 
 *(Note: Deployed on Render's free tier — the first request after inactivity may take ~30–60 seconds to wake up.)*
 
